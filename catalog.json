@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-29T02:21:05Z",
+ "generated": "2026-12-23T21:34:47Z",
  "sections": [
   {
    "key": "gazettes",
    "label": "Gazettes",
-   "count": 43
+   "count": 46
   },
   {
    "key": "booklets",
@@ -14,7 +14,7 @@
   {
    "key": "broadsheets",
    "label": "Broadsheets",
-   "count": 22
+   "count": 25
   },
   {
    "key": "magazines",
@@ -36,9 +36,9 @@
    "key": "tve-monthly",
    "label": "The Voice Express",
    "kind": "issues",
-   "count": 22,
-   "cover": "static/uploads/_icon_93dab05f1951.png",
-   "latest": "2026-09-01",
+   "count": 25,
+   "cover": "static/uploads/_icon_c24256ac4811.png",
+   "latest": "2026-12-01",
    "earliest": "2023-02-01"
   }
  ],
@@ -1055,7 +1055,7 @@
    "file": "broadsheet_2023_02.pdf",
    "url": "static/media/broadsheet_2023_02.pdf",
    "ext": "pdf",
-   "size": 1099234,
+   "size": 1276575,
    "date": "2023-02-01",
    "tags": [
     "VOICE",
@@ -1090,7 +1090,7 @@
    "file": "broadsheet_2023_03.pdf",
    "url": "static/media/broadsheet_2023_03.pdf",
    "ext": "pdf",
-   "size": 914112,
+   "size": 1042561,
    "date": "2023-03-01",
    "tags": [
     "VOICE",
@@ -1125,7 +1125,7 @@
    "file": "broadsheet_2023_04.pdf",
    "url": "static/media/broadsheet_2023_04.pdf",
    "ext": "pdf",
-   "size": 1033746,
+   "size": 814976,
    "date": "2023-04-01",
    "tags": [
     "VOICE",
@@ -1160,7 +1160,7 @@
    "file": "broadsheet_2023_09.pdf",
    "url": "static/media/broadsheet_2023_09.pdf",
    "ext": "pdf",
-   "size": 1786328,
+   "size": 1389810,
    "date": "2023-09-01",
    "tags": [
     "VOICE",
@@ -1195,7 +1195,7 @@
    "file": "broadsheet_2024_02.pdf",
    "url": "static/media/broadsheet_2024_02.pdf",
    "ext": "pdf",
-   "size": 2053450,
+   "size": 2174162,
    "date": "2024-02-01",
    "tags": [
     "VOICE",
@@ -1230,7 +1230,7 @@
    "file": "broadsheet_2024_03.pdf",
    "url": "static/media/broadsheet_2024_03.pdf",
    "ext": "pdf",
-   "size": 872957,
+   "size": 965539,
    "date": "2024-03-01",
    "tags": [
     "VOICE",
@@ -1265,7 +1265,7 @@
    "file": "broadsheet_2024_04.pdf",
    "url": "static/media/broadsheet_2024_04.pdf",
    "ext": "pdf",
-   "size": 1140598,
+   "size": 1337033,
    "date": "2024-04-01",
    "tags": [
     "VOICE",
@@ -1300,7 +1300,7 @@
    "file": "broadsheet_2024_07.pdf",
    "url": "static/media/broadsheet_2024_07.pdf",
    "ext": "pdf",
-   "size": 1105039,
+   "size": 1266909,
    "date": "2024-07-01",
    "tags": [
     "VOICE",
@@ -1334,7 +1334,7 @@
    "file": "broadsheet_2024_08.pdf",
    "url": "static/media/broadsheet_2024_08.pdf",
    "ext": "pdf",
-   "size": 1265029,
+   "size": 1308315,
    "date": "2024-08-01",
    "tags": [
     "VOICE",
@@ -1369,7 +1369,7 @@
    "file": "broadsheet_2024_09.pdf",
    "url": "static/media/broadsheet_2024_09.pdf",
    "ext": "pdf",
-   "size": 1720030,
+   "size": 1859661,
    "date": "2024-09-01",
    "tags": [
     "VOICE",
@@ -1404,7 +1404,7 @@
    "file": "broadsheet_2024_10.pdf",
    "url": "static/media/broadsheet_2024_10.pdf",
    "ext": "pdf",
-   "size": 3172637,
+   "size": 3795757,
    "date": "2024-10-01",
    "tags": [
     "VOICE",
@@ -1439,7 +1439,7 @@
    "file": "broadsheet_2025_01.pdf",
    "url": "static/media/broadsheet_2025_01.pdf",
    "ext": "pdf",
-   "size": 1803170,
+   "size": 2020840,
    "date": "2025-01-01",
    "tags": [
     "VOICE",
@@ -1474,7 +1474,7 @@
    "file": "broadsheet_2025_07.pdf",
    "url": "static/media/broadsheet_2025_07.pdf",
    "ext": "pdf",
-   "size": 570063,
+   "size": 683287,
    "date": "2025-07-01",
    "tags": [
     "VOICE",
@@ -1508,7 +1508,7 @@
    "file": "broadsheet_2025_12.pdf",
    "url": "static/media/broadsheet_2025_12.pdf",
    "ext": "pdf",
-   "size": 627995,
+   "size": 626868,
    "date": "2025-12-01",
    "tags": [
     "VOICE",
@@ -1543,7 +1543,7 @@
    "file": "broadsheet_2026_01.pdf",
    "url": "static/media/broadsheet_2026_01.pdf",
    "ext": "pdf",
-   "size": 533162,
+   "size": 395424,
    "date": "2026-01-01",
    "tags": [
     "VOICE",
@@ -1578,7 +1578,7 @@
    "file": "broadsheet_2026_03.pdf",
    "url": "static/media/broadsheet_2026_03.pdf",
    "ext": "pdf",
-   "size": 3871059,
+   "size": 3951430,
    "date": "2026-03-01",
    "tags": [
     "VOICE",
@@ -1613,7 +1613,7 @@
    "file": "broadsheet_2026_04.pdf",
    "url": "static/media/broadsheet_2026_04.pdf",
    "ext": "pdf",
-   "size": 539164,
+   "size": 663213,
    "date": "2026-04-01",
    "tags": [
     "VOICE",
@@ -1648,7 +1648,7 @@
    "file": "broadsheet_2026_07.pdf",
    "url": "static/media/broadsheet_2026_07.pdf",
    "ext": "pdf",
-   "size": 974818,
+   "size": 1063158,
    "date": "2026-07-01",
    "tags": [
     "VOICE",
@@ -1682,7 +1682,7 @@
    "file": "gazette_100.pdf",
    "url": "static/media/gazette_100.pdf",
    "ext": "pdf",
-   "size": 1074167,
+   "size": 1158722,
    "date": "2024-07-16",
    "tags": [
     "Israel",
@@ -1692,7 +1692,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: \"It's Okay, They're Just Playing With Us\": Games of the Gun from the Occupied West Bank",
+   "title": "\"It's Okay, They're Just Playing With Us\": Games of the Gun from the Occupied West Bank",
    "cover": "static/uploads/_icon_39c03086570e.png",
    "read_file": "gazette_100.html",
    "read_url": "static/media/gazette_100.html",
@@ -1723,7 +1723,7 @@
    "file": "gazette_101.pdf",
    "url": "static/media/gazette_101.pdf",
    "ext": "pdf",
-   "size": 412202,
+   "size": 516127,
    "date": "2024-07-25",
    "tags": [
     "Academic Freedom",
@@ -1733,7 +1733,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “Professor Subramanian is Being Targeted Because She Dared to Call Out the Relationship of the Indian Caste System with Vedic Mathematics”",
+   "title": "“Professor Subramanian is Being Targeted Because She Dared to Call Out the Relationship of the Indian Caste System with Vedic Mathematics”",
    "cover": "static/uploads/_icon_441f6c3de90f.png",
    "read_file": "gazette_101.html",
    "read_url": "static/media/gazette_101.html",
@@ -1764,7 +1764,7 @@
    "file": "gazette_102.pdf",
    "url": "static/media/gazette_102.pdf",
    "ext": "pdf",
-   "size": 1106373,
+   "size": 1146234,
    "date": "2024-07-25",
    "tags": [
     "Academic Freedom",
@@ -1774,7 +1774,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Indian Professor Expelled from ICME’15 for Caste-Critical Comments During Vedic Math Session",
+   "title": "Indian Professor Expelled from ICME’15 for Caste-Critical Comments During Vedic Math Session",
    "cover": "static/uploads/_icon_da9d561d5298.png",
    "read_file": "gazette_102.html",
    "read_url": "static/media/gazette_102.html",
@@ -1805,7 +1805,7 @@
    "file": "gazette_103.pdf",
    "url": "static/media/gazette_103.pdf",
    "ext": "pdf",
-   "size": 3930952,
+   "size": 3937970,
    "date": "2024-08-11",
    "tags": [
     "Media Trial",
@@ -1815,7 +1815,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Kuch Toh Log",
+   "title": "Kuch Toh Log",
    "cover": "static/uploads/_icon_b98b728aa043.png",
    "read_file": "gazette_103.html",
    "read_url": "static/media/gazette_103.html",
@@ -1846,7 +1846,7 @@
    "file": "gazette_104.pdf",
    "url": "static/media/gazette_104.pdf",
    "ext": "pdf",
-   "size": 3380783,
+   "size": 2686441,
    "date": "2024-09-02",
    "tags": [
     "Caste",
@@ -1856,7 +1856,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Jai Bhim Kunj",
+   "title": "Jai Bhim Kunj",
    "cover": "static/uploads/_icon_982935d50e4a.png",
    "read_file": "gazette_104.html",
    "read_url": "static/media/gazette_104.html",
@@ -1887,7 +1887,7 @@
    "file": "gazette_105.pdf",
    "url": "static/media/gazette_105.pdf",
    "ext": "pdf",
-   "size": 408918,
+   "size": 545553,
    "date": "2024-10-10",
    "tags": [
     "Capitalism",
@@ -1897,7 +1897,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Fickle Grief: COLLECTIVE Delhi Secretary Sourya’s Full Statement Against the Posthumous Veneration of Ratan N. Tata",
+   "title": "Fickle Grief: COLLECTIVE Delhi Secretary Sourya’s Full Statement Against the Posthumous Veneration of Ratan N. Tata",
    "cover": "static/uploads/_icon_d8cf720dd351.png",
    "read_file": "gazette_105.html",
    "read_url": "static/media/gazette_105.html",
@@ -1928,7 +1928,7 @@
    "file": "gazette_106.pdf",
    "url": "static/media/gazette_106.pdf",
    "ext": "pdf",
-   "size": 1312675,
+   "size": 1374339,
    "date": "2024-10-12",
    "tags": [
     "Capitalism",
@@ -1938,7 +1938,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “Have Spoken Ill of Him in Life, Will Continue to Do So in Death” – Leftist Youth Group Slams ‘Posthumous Veneration’ of Ratan Tata by Foreign &amp; National Press",
+   "title": "“Have Spoken Ill of Him in Life, Will Continue to Do So in Death” – Leftist Youth Group Slams ‘Posthumous Veneration’ of Ratan Tata by Foreign & National Press",
    "cover": "static/uploads/_icon_fdab13718b1b.png",
    "read_file": "gazette_106.html",
    "read_url": "static/media/gazette_106.html",
@@ -1969,7 +1969,7 @@
    "file": "gazette_107.pdf",
    "url": "static/media/gazette_107.pdf",
    "ext": "pdf",
-   "size": 14381098,
+   "size": 6318516,
    "date": "2024-10-15",
    "tags": [
     "G.N. Saibaba",
@@ -1979,7 +1979,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “They Don’t Know How to Kill Me”",
+   "title": "“They Don’t Know How to Kill Me”",
    "cover": "static/uploads/_icon_2c5ed8cba153.png",
    "read_file": "gazette_107.html",
    "read_url": "static/media/gazette_107.html",
@@ -2010,7 +2010,7 @@
    "file": "gazette_108.pdf",
    "url": "static/media/gazette_108.pdf",
    "ext": "pdf",
-   "size": 9122633,
+   "size": 2361292,
    "date": "2024-10-17",
    "tags": [
     "Labour",
@@ -2020,7 +2020,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “Companies Have Made Up Their Own Law”: Labour Unions, Activists Host PC Ahead of Maruti Suzuki Workers’ ‘Chalo IMT’ March on Friday, Implore Public to Join",
+   "title": "“Companies Have Made Up Their Own Law”: Labour Unions, Activists Host PC Ahead of Maruti Suzuki Workers’ ‘Chalo IMT’ March on Friday, Implore Public to Join",
    "cover": "static/uploads/_icon_44082ecd4ea9.png",
    "read_file": "gazette_108.html",
    "read_url": "static/media/gazette_108.html",
@@ -2051,7 +2051,7 @@
    "file": "gazette_109.pdf",
    "url": "static/media/gazette_109.pdf",
    "ext": "pdf",
-   "size": 1118324,
+   "size": 1145490,
    "date": "2025-01-06",
    "tags": [
     "Contract Labour",
@@ -2061,7 +2061,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: 'Equal Work, Equal Pay': 'Temporary' Maruti-Suzuki Workers Establish Union, Join Hands With Protesting Terminated Workers",
+   "title": "'Equal Work, Equal Pay': 'Temporary' Maruti-Suzuki Workers Establish Union, Join Hands With Protesting Terminated Workers",
    "cover": "static/uploads/_icon_72e51c1c7b1d.png",
    "read_file": "gazette_109.html",
    "read_url": "static/media/gazette_109.html",
@@ -2092,7 +2092,7 @@
    "file": "gazette_110.pdf",
    "url": "static/media/gazette_110.pdf",
    "ext": "pdf",
-   "size": 477752,
+   "size": 644381,
    "date": "2025-01-07",
    "tags": [
     "Bastar",
@@ -2102,7 +2102,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “He was the Personification of Bravery”: Lauded National Journalist Deepankar Ghose Remembers Mukesh Chandrakar, Criticises Treatment of Regional Reporters",
+   "title": "“He was the Personification of Bravery”: Lauded National Journalist Deepankar Ghose Remembers Mukesh Chandrakar, Criticises Treatment of Regional Reporters",
    "cover": "static/uploads/_icon_6874d5b53b81.png",
    "read_file": "gazette_110.html",
    "read_url": "static/media/gazette_110.html",
@@ -2133,7 +2133,7 @@
    "file": "gazette_111.pdf",
    "url": "static/media/gazette_111.pdf",
    "ext": "pdf",
-   "size": 1213581,
+   "size": 1270152,
    "date": "2025-01-11",
    "tags": [
     "Contract Labour",
@@ -2143,7 +2143,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “Not Your Footballs!” Newly Formed Union of Non-Permanent Maruti-Suzuki Employees Intensifies Agitation, Calls Out Abuse of Contract Workers",
+   "title": "“Not Your Footballs!” Newly Formed Union of Non-Permanent Maruti-Suzuki Employees Intensifies Agitation, Calls Out Abuse of Contract Workers",
    "cover": "static/uploads/_icon_f9d333686471.png",
    "read_file": "gazette_111.html",
    "read_url": "static/media/gazette_111.html",
@@ -2174,7 +2174,7 @@
    "file": "gazette_112.pdf",
    "url": "static/media/gazette_112.pdf",
    "ext": "pdf",
-   "size": 43465912,
+   "size": 4152773,
    "date": "2025-01-30",
    "tags": [
     "IMT Manesar",
@@ -2184,7 +2184,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: 'Section 144' at IMT Manesar: Police Violence Against Protesting Maruti Workers Intensifies Ahead of Tripartite Meet, Violates Court Order",
+   "title": "'Section 144' at IMT Manesar: Police Violence Against Protesting Maruti Workers Intensifies Ahead of Tripartite Meet, Violates Court Order",
    "cover": "static/uploads/_icon_d74d10dde8af.png",
    "read_file": "gazette_112.html",
    "read_url": "static/media/gazette_112.html",
@@ -2215,7 +2215,7 @@
    "file": "gazette_113.pdf",
    "url": "static/media/gazette_113.pdf",
    "ext": "pdf",
-   "size": 1173501,
+   "size": 1281883,
    "date": "2025-07-22",
    "tags": [
     "Israel",
@@ -2225,7 +2225,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Peaceful Palestine Solidarity Demo in New Delhi Runs Into Rough Weather",
+   "title": "Peaceful Palestine Solidarity Demo in New Delhi Runs Into Rough Weather",
    "cover": "static/uploads/_icon_b632c5e69d01.png",
    "read_file": "gazette_113.html",
    "read_url": "static/media/gazette_113.html",
@@ -2256,7 +2256,7 @@
    "file": "gazette_114.pdf",
    "url": "static/media/gazette_114.pdf",
    "ext": "pdf",
-   "size": 571938,
+   "size": 642006,
    "date": "2025-12-18",
    "tags": [
     "CAA",
@@ -2267,7 +2267,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Sab Kuch Yaad Rakha Jayega",
+   "title": "Sab Kuch Yaad Rakha Jayega",
    "cover": "static/uploads/_icon_e12294d4afcb.png",
    "read_file": "gazette_114.html",
    "read_url": "static/media/gazette_114.html",
@@ -2298,7 +2298,7 @@
    "file": "gazette_115.pdf",
    "url": "static/media/gazette_115.pdf",
    "ext": "pdf",
-   "size": 1238865,
+   "size": 1343021,
    "date": "2026-01-30",
    "tags": [
     "Arms Trade",
@@ -2308,7 +2308,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: 'Matters of Money': 43 Organisations Demand India's Withdrawal From Bilateral Investment Agreement with Israel Amidst Ongoing Genocide In Gaza",
+   "title": "'Matters of Money': 43 Organisations Demand India's Withdrawal From Bilateral Investment Agreement with Israel Amidst Ongoing Genocide In Gaza",
    "cover": "static/uploads/_icon_0952265515de.png",
    "read_file": "gazette_115.html",
    "read_url": "static/media/gazette_115.html",
@@ -2339,7 +2339,7 @@
    "file": "gazette_116.pdf",
    "url": "static/media/gazette_116.pdf",
    "ext": "pdf",
-   "size": 12368185,
+   "size": 12443211,
    "date": "2026-03-24",
    "tags": [
     "International Women's Day",
@@ -2349,7 +2349,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Bengal Remembers: Sengar, Epstein, and RG Kar's Legacy on International Women's Day in 2026",
+   "title": "Bengal Remembers: Sengar, Epstein, and RG Kar's Legacy on International Women's Day in 2026",
    "cover": "static/uploads/_icon_cdce4ed6906c.png",
    "read_file": "gazette_116.html",
    "read_url": "static/media/gazette_116.html",
@@ -2380,7 +2380,7 @@
    "file": "gazette_117.pdf",
    "url": "static/media/gazette_117.pdf",
    "ext": "pdf",
-   "size": 733294,
+   "size": 842395,
    "date": "2026-04-03",
    "tags": [
     "Dissent",
@@ -2390,7 +2390,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Ek Waqt ki Namaaz",
+   "title": "Ek Waqt ki Namaaz",
    "cover": "static/uploads/_icon_39968567392f.png",
    "read_file": "gazette_117.html",
    "read_url": "static/media/gazette_117.html",
@@ -2421,7 +2421,7 @@
    "file": "gazette_67.pdf",
    "url": "static/media/gazette_67.pdf",
    "ext": "pdf",
-   "size": 987202,
+   "size": 1063426,
    "date": "2023-02-12",
    "tags": [
     "Delhi University",
@@ -2431,7 +2431,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: The Endemic Ecosystems of DU Sub Fests: CADET’23",
+   "title": "The Endemic Ecosystems of DU Sub Fests: CADET’23",
    "cover": "static/uploads/_icon_6dcf4680f0b2.png",
    "read_file": "gazette_67.html",
    "read_url": "static/media/gazette_67.html",
@@ -2462,7 +2462,7 @@
    "file": "gazette_68.pdf",
    "url": "static/media/gazette_68.pdf",
    "ext": "pdf",
-   "size": 917493,
+   "size": 1010474,
    "date": "2023-02-19",
    "tags": [
     "Agatha Christie",
@@ -2471,7 +2471,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Absent in the Spring",
+   "title": "Absent in the Spring",
    "cover": "static/uploads/_icon_947814afbbbc.png",
    "read_file": "gazette_68.html",
    "read_url": "static/media/gazette_68.html",
@@ -2502,7 +2502,7 @@
    "file": "gazette_69.pdf",
    "url": "static/media/gazette_69.pdf",
    "ext": "pdf",
-   "size": 1452903,
+   "size": 1582044,
    "date": "2023-02-26",
    "tags": [
     "Book Review",
@@ -2511,7 +2511,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Aurat ke Haq Mein",
+   "title": "Aurat ke Haq Mein",
    "cover": "static/uploads/_icon_238a93b83e41.png",
    "read_file": "gazette_69.html",
    "read_url": "static/media/gazette_69.html",
@@ -2542,7 +2542,7 @@
    "file": "gazette_70.pdf",
    "url": "static/media/gazette_70.pdf",
    "ext": "pdf",
-   "size": 10248997,
+   "size": 2144250,
    "date": "2023-03-12",
    "tags": [
     "Holi",
@@ -2551,7 +2551,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: जीवन के रंग",
+   "title": "जीवन के रंग",
    "cover": "static/uploads/_icon_68c862f59c11.png",
    "read_file": "gazette_70.html",
    "read_url": "static/media/gazette_70.html",
@@ -2582,7 +2582,7 @@
    "file": "gazette_71.pdf",
    "url": "static/media/gazette_71.pdf",
    "ext": "pdf",
-   "size": 999585,
+   "size": 1101086,
    "date": "2023-03-26",
    "tags": [
     "Cinema",
@@ -2592,7 +2592,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Tamasha and the artist within",
+   "title": "Tamasha and the artist within",
    "cover": "static/uploads/_icon_ecd48ef737d7.png",
    "read_file": "gazette_71.html",
    "read_url": "static/media/gazette_71.html",
@@ -2620,35 +2620,10 @@
    "article_count": 1
   },
   {
-   "file": "gazette_72.pdf",
-   "url": "static/media/gazette_72.pdf",
-   "ext": "pdf",
-   "size": 1044418,
-   "date": "2026-08-24",
-   "tags": [],
-   "subtitle": null,
-   "type": "gazette",
-   "title": "Gazette: Understanding H3N2: Symptoms, Transmission, and Prevention",
-   "cover": "static/uploads/_icon_9ccb01666c6b.png",
-   "read_file": "gazette_72.html",
-   "read_url": "static/media/gazette_72.html",
-   "read_ext": "html",
-   "currency": "INR",
-   "price_min": 0.0,
-   "price_sugg": 0.0,
-   "section": "gazettes",
-   "id": "gazette-72",
-   "year": "2026",
-   "publication_id": 261,
-   "dtp_project_id": 103,
-   "author": null,
-   "article_count": 1
-  },
-  {
    "file": "gazette_73.pdf",
    "url": "static/media/gazette_73.pdf",
    "ext": "pdf",
-   "size": 952380,
+   "size": 1183244,
    "date": "2023-04-11",
    "tags": [
     "Bihar",
@@ -2658,7 +2633,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: बोया पेड़ बबूल का",
+   "title": "बोया पेड़ बबूल का",
    "cover": "static/uploads/_icon_dcdce156e202.png",
    "read_file": "gazette_73.html",
    "read_url": "static/media/gazette_73.html",
@@ -2689,7 +2664,7 @@
    "file": "gazette_83.pdf",
    "url": "static/media/gazette_83.pdf",
    "ext": "pdf",
-   "size": 641635,
+   "size": 708556,
    "date": "2023-04-16",
    "tags": [
     "Environment",
@@ -2698,7 +2673,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Uniting for a Sustainable Fashion Future: The Power of Collective Action",
+   "title": "Uniting for a Sustainable Fashion Future: The Power of Collective Action",
    "cover": "static/uploads/_icon_20afa96e130e.png",
    "read_file": "gazette_83.html",
    "read_url": "static/media/gazette_83.html",
@@ -2729,7 +2704,7 @@
    "file": "gazette_84.pdf",
    "url": "static/media/gazette_84.pdf",
    "ext": "pdf",
-   "size": 33461389,
+   "size": 3215721,
    "date": "2023-09-10",
    "tags": [
     "Authoritarianism",
@@ -2738,7 +2713,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Dictate",
+   "title": "Dictate",
    "cover": "static/uploads/_icon_b1f79cc3452a.png",
    "read_file": "gazette_84.html",
    "read_url": "static/media/gazette_84.html",
@@ -2766,35 +2741,10 @@
    "article_count": 1
   },
   {
-   "file": "gazette_85.pdf",
-   "url": "static/media/gazette_85.pdf",
-   "ext": "pdf",
-   "size": 391947,
-   "date": "2026-08-24",
-   "tags": [],
-   "subtitle": null,
-   "type": "gazette",
-   "title": "Gazette: Merchandise",
-   "cover": "static/uploads/_icon_a388db70b7a2.png",
-   "read_file": "gazette_85.html",
-   "read_url": "static/media/gazette_85.html",
-   "read_ext": "html",
-   "currency": "INR",
-   "price_min": 0.0,
-   "price_sugg": 0.0,
-   "section": "gazettes",
-   "id": "gazette-85",
-   "year": "2026",
-   "publication_id": 265,
-   "dtp_project_id": 81,
-   "author": null,
-   "article_count": 1
-  },
-  {
    "file": "gazette_86.pdf",
    "url": "static/media/gazette_86.pdf",
    "ext": "pdf",
-   "size": 656847,
+   "size": 705711,
    "date": "2023-09-10",
    "tags": [
     "Authoritarianism",
@@ -2804,7 +2754,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Boiled Frogs: A Case Study of One of Global Politics' Most Haunting Autocratic Takeovers &amp; the Quiet Revelations it Makes About Modern Democracy",
+   "title": "Boiled Frogs: A Case Study of One of Global Politics' Most Haunting Autocratic Takeovers & the Quiet Revelations it Makes About Modern Democracy",
    "cover": "static/uploads/_icon_ca143154f0f6.png",
    "read_file": "gazette_86.html",
    "read_url": "static/media/gazette_86.html",
@@ -2835,7 +2785,7 @@
    "file": "gazette_87.pdf",
    "url": "static/media/gazette_87.pdf",
    "ext": "pdf",
-   "size": 1888784,
+   "size": 1529365,
    "date": "2023-09-19",
    "tags": [
     "Authoritarianism",
@@ -2844,7 +2794,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: The First Dictator",
+   "title": "The First Dictator",
    "cover": "static/uploads/_icon_e3418e26a418.png",
    "read_file": "gazette_87.html",
    "read_url": "static/media/gazette_87.html",
@@ -2875,7 +2825,7 @@
    "file": "gazette_88.pdf",
    "url": "static/media/gazette_88.pdf",
    "ext": "pdf",
-   "size": 1160565,
+   "size": 1213642,
    "date": "2024-02-12",
    "tags": [
     "Judiciary",
@@ -2885,7 +2835,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: UP Higher Judicial Service Rules Amendment: Explanation &amp; Analysis",
+   "title": "UP Higher Judicial Service Rules Amendment: Explanation & Analysis",
    "cover": "static/uploads/_icon_88056875677f.png",
    "read_file": "gazette_88.html",
    "read_url": "static/media/gazette_88.html",
@@ -2916,7 +2866,7 @@
    "file": "gazette_89.pdf",
    "url": "static/media/gazette_89.pdf",
    "ext": "pdf",
-   "size": 977810,
+   "size": 1099213,
    "date": "2024-02-12",
    "tags": [
     "Censorship",
@@ -2925,7 +2875,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Editor’s Desk: Then They Came for the News",
+   "title": "Editor’s Desk: Then They Came for the News",
    "cover": "static/uploads/_icon_13ba477ec34a.png",
    "read_file": "gazette_89.html",
    "read_url": "static/media/gazette_89.html",
@@ -2956,7 +2906,7 @@
    "file": "gazette_90.pdf",
    "url": "static/media/gazette_90.pdf",
    "ext": "pdf",
-   "size": 1420095,
+   "size": 1464511,
    "date": "2024-02-14",
    "tags": [
     "Delhi University",
@@ -2966,7 +2916,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Classes on Hold for ‘Viksit Bharat’; Principal Busy in Photo-Op with Modi Cut-Out",
+   "title": "Classes on Hold for ‘Viksit Bharat’; Principal Busy in Photo-Op with Modi Cut-Out",
    "cover": "static/uploads/_icon_33967be464e9.png",
    "read_file": "gazette_90.html",
    "read_url": "static/media/gazette_90.html",
@@ -2997,7 +2947,7 @@
    "file": "gazette_91.pdf",
    "url": "static/media/gazette_91.pdf",
    "ext": "pdf",
-   "size": 19249035,
+   "size": 4766375,
    "date": "2024-02-19",
    "tags": [
     "Book Fair",
@@ -3007,7 +2957,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: अंधविश्वास और अन्य बकवास",
+   "title": "अंधविश्वास और अन्य बकवास",
    "cover": "static/uploads/_icon_abc8d224412e.png",
    "read_file": "gazette_91.html",
    "read_url": "static/media/gazette_91.html",
@@ -3038,7 +2988,7 @@
    "file": "gazette_92.pdf",
    "url": "static/media/gazette_92.pdf",
    "ext": "pdf",
-   "size": 1264842,
+   "size": 1330433,
    "date": "2024-02-20",
    "tags": [
     "Agriculture",
@@ -3047,7 +2997,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: “Aane Do Dilli, Seedha Goli Maar Denge”- Middle-Class Hostility Towards Farmers on the Rise, Turning Violent",
+   "title": "“Aane Do Dilli, Seedha Goli Maar Denge”- Middle-Class Hostility Towards Farmers on the Rise, Turning Violent",
    "cover": "static/uploads/_icon_445fcef1b46c.png",
    "read_file": "gazette_92.html",
    "read_url": "static/media/gazette_92.html",
@@ -3078,7 +3028,7 @@
    "file": "gazette_93.pdf",
    "url": "static/media/gazette_93.pdf",
    "ext": "pdf",
-   "size": 1100939,
+   "size": 1130571,
    "date": "2024-03-27",
    "tags": [
     "Indian Politics",
@@ -3088,7 +3038,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: 'I am the Head of my Household, He is the Head of India’s': How Narendra Modi Earned the Favour of the Indian Middle Class",
+   "title": "'I am the Head of my Household, He is the Head of India’s': How Narendra Modi Earned the Favour of the Indian Middle Class",
    "cover": "static/uploads/_icon_348b15ba6738.png",
    "read_file": "gazette_93.html",
    "read_url": "static/media/gazette_93.html",
@@ -3119,7 +3069,7 @@
    "file": "gazette_94.pdf",
    "url": "static/media/gazette_94.pdf",
    "ext": "pdf",
-   "size": 1034462,
+   "size": 1130370,
    "date": "2024-03-29",
    "tags": [
     "Delhi University",
@@ -3129,7 +3079,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Women's College Infirmary Charges Five Rupees Per Pad; Automatic Dispensers Charge Ten",
+   "title": "Women's College Infirmary Charges Five Rupees Per Pad; Automatic Dispensers Charge Ten",
    "cover": "static/uploads/_icon_bc151d8cf59e.png",
    "read_file": "gazette_94.html",
    "read_url": "static/media/gazette_94.html",
@@ -3160,7 +3110,7 @@
    "file": "gazette_95.pdf",
    "url": "static/media/gazette_95.pdf",
    "ext": "pdf",
-   "size": 650170,
+   "size": 717318,
    "date": "2024-03-30",
    "tags": [
     "Fast Fashion",
@@ -3169,7 +3119,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Tokyo Thrift: Embracing the Strange Individualisation of the Sustainable Fashion Problem",
+   "title": "Tokyo Thrift: Embracing the Strange Individualisation of the Sustainable Fashion Problem",
    "cover": "static/uploads/_icon_e85a8953abb1.png",
    "read_file": "gazette_95.html",
    "read_url": "static/media/gazette_95.html",
@@ -3200,7 +3150,7 @@
    "file": "gazette_96.pdf",
    "url": "static/media/gazette_96.pdf",
    "ext": "pdf",
-   "size": 3410027,
+   "size": 3489164,
    "date": "2024-04-01",
    "tags": [
     "CAA",
@@ -3210,7 +3160,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Of Muslims &amp; Vermin",
+   "title": "Of Muslims & Vermin",
    "cover": "static/uploads/_icon_207b4bf9e783.png",
    "read_file": "gazette_96.html",
    "read_url": "static/media/gazette_96.html",
@@ -3241,7 +3191,7 @@
    "file": "gazette_97.pdf",
    "url": "static/media/gazette_97.pdf",
    "ext": "pdf",
-   "size": 1026699,
+   "size": 1315570,
    "date": "2024-04-06",
    "tags": [
     "Book Review",
@@ -3250,7 +3200,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: औरत के हक में",
+   "title": "औरत के हक में",
    "cover": "static/uploads/_icon_a067e290ec99.png",
    "read_file": "gazette_97.html",
    "read_url": "static/media/gazette_97.html",
@@ -3281,7 +3231,7 @@
    "file": "gazette_98.pdf",
    "url": "static/media/gazette_98.pdf",
    "ext": "pdf",
-   "size": 1154889,
+   "size": 1231355,
    "date": "2024-04-12",
    "tags": [
     "Arvind Kejriwal",
@@ -3291,7 +3241,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: The Legal Crusader: Unveiling the PIL Journey of Surjit Singh Yadav",
+   "title": "The Legal Crusader: Unveiling the PIL Journey of Surjit Singh Yadav",
    "cover": "static/uploads/_icon_a38eb92db305.png",
    "read_file": "gazette_98.html",
    "read_url": "static/media/gazette_98.html",
@@ -3322,7 +3272,7 @@
    "file": "gazette_99.pdf",
    "url": "static/media/gazette_99.pdf",
    "ext": "pdf",
-   "size": 2405436,
+   "size": 2458236,
    "date": "2024-07-09",
    "tags": [
     "Feminism",
@@ -3331,7 +3281,7 @@
    ],
    "subtitle": null,
    "type": "gazette",
-   "title": "Gazette: Labyarinth",
+   "title": "Labyarinth",
    "cover": "static/uploads/_icon_4a29195e281a.png",
    "read_file": "gazette_99.html",
    "read_url": "static/media/gazette_99.html",
@@ -3362,7 +3312,7 @@
    "file": "compilation_10_2026-05-12-2026-05-15.pdf",
    "url": "static/media/compilation_10_2026-05-12-2026-05-15.pdf",
    "ext": "pdf",
-   "size": 1057862,
+   "size": 1037862,
    "date": "2026-05-15",
    "tags": [
     "BLOTTER",
@@ -3419,7 +3369,7 @@
    "file": "compilation_10_2026-05-18-2026-05-24.pdf",
    "url": "static/media/compilation_10_2026-05-18-2026-05-24.pdf",
    "ext": "pdf",
-   "size": 1174876,
+   "size": 1156029,
    "date": "2026-05-24",
    "tags": [
     "BLOTTER",
@@ -3482,7 +3432,7 @@
    "file": "compilation_10_2026-05-27-2026-05-30.pdf",
    "url": "static/media/compilation_10_2026-05-27-2026-05-30.pdf",
    "ext": "pdf",
-   "size": 1046466,
+   "size": 1025594,
    "date": "2026-05-30",
    "tags": [
     "BLOTTER",
@@ -3539,7 +3489,7 @@
    "file": "compilation_10_2026-06-02-2026-06-05.pdf",
    "url": "static/media/compilation_10_2026-06-02-2026-06-05.pdf",
    "ext": "pdf",
-   "size": 3372366,
+   "size": 3351551,
    "date": "2026-06-05",
    "tags": [
     "BLOTTER",
@@ -3596,7 +3546,7 @@
    "file": "compilation_10_2026-06-08-2026-06-14.pdf",
    "url": "static/media/compilation_10_2026-06-08-2026-06-14.pdf",
    "ext": "pdf",
-   "size": 4765906,
+   "size": 4742817,
    "date": "2026-06-14",
    "tags": [
     "BLOTTER",
@@ -3659,7 +3609,7 @@
    "file": "compilation_10_2026-06-17-2026-06-20.pdf",
    "url": "static/media/compilation_10_2026-06-17-2026-06-20.pdf",
    "ext": "pdf",
-   "size": 3460283,
+   "size": 3439782,
    "date": "2026-06-20",
    "tags": [
     "BLOTTER",
@@ -3716,7 +3666,7 @@
    "file": "compilation_10_2026-06-23-2026-06-26.pdf",
    "url": "static/media/compilation_10_2026-06-23-2026-06-26.pdf",
    "ext": "pdf",
-   "size": 3477232,
+   "size": 3453875,
    "date": "2026-06-26",
    "tags": [
     "BLOTTER",
@@ -3773,7 +3723,7 @@
    "file": "compilation_10_2026-06-29-2026-07-05.pdf",
    "url": "static/media/compilation_10_2026-06-29-2026-07-05.pdf",
    "ext": "pdf",
-   "size": 2361398,
+   "size": 2340799,
    "date": "2026-07-05",
    "tags": [
     "BLOTTER",
@@ -3836,7 +3786,7 @@
    "file": "compilation_10_2026-07-08-2026-07-11.pdf",
    "url": "static/media/compilation_10_2026-07-08-2026-07-11.pdf",
    "ext": "pdf",
-   "size": 1062231,
+   "size": 1038331,
    "date": "2026-07-11",
    "tags": [
     "BLOTTER",
@@ -3893,7 +3843,7 @@
    "file": "compilation_10_2026-07-14-2026-07-17.pdf",
    "url": "static/media/compilation_10_2026-07-14-2026-07-17.pdf",
    "ext": "pdf",
-   "size": 1058756,
+   "size": 1036861,
    "date": "2026-07-17",
    "tags": [
     "BLOTTER",
@@ -3950,7 +3900,7 @@
    "file": "compilation_10_2026-07-20-2026-07-26.pdf",
    "url": "static/media/compilation_10_2026-07-20-2026-07-26.pdf",
    "ext": "pdf",
-   "size": 1181925,
+   "size": 1155948,
    "date": "2026-07-26",
    "tags": [
     "BLOTTER",
@@ -4013,7 +3963,7 @@
    "file": "compilation_10_2026-07-29-2026-08-01.pdf",
    "url": "static/media/compilation_10_2026-07-29-2026-08-01.pdf",
    "ext": "pdf",
-   "size": 1637641,
+   "size": 1616142,
    "date": "2026-08-01",
    "tags": [
     "BLOTTER",
@@ -4070,7 +4020,7 @@
    "file": "compilation_10_2026-08-04-2026-08-07.pdf",
    "url": "static/media/compilation_10_2026-08-04-2026-08-07.pdf",
    "ext": "pdf",
-   "size": 2222493,
+   "size": 2196279,
    "date": "2026-08-07",
    "tags": [
     "BLOTTER",
@@ -4127,7 +4077,7 @@
    "file": "compilation_10_2026-08-10-2026-08-16.pdf",
    "url": "static/media/compilation_10_2026-08-10-2026-08-16.pdf",
    "ext": "pdf",
-   "size": 2936379,
+   "size": 2908883,
    "date": "2026-08-16",
    "tags": [
     "BLOTTER",
@@ -4190,7 +4140,7 @@
    "file": "compilation_10_2026-08-19-2026-08-22.pdf",
    "url": "static/media/compilation_10_2026-08-19-2026-08-22.pdf",
    "ext": "pdf",
-   "size": 2222183,
+   "size": 2196669,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -4247,7 +4197,7 @@
    "file": "broadsheet_2026_05.pdf",
    "url": "static/media/broadsheet_2026_05.pdf",
    "ext": "pdf",
-   "size": 942469,
+   "size": 1038518,
    "date": "2026-05-01",
    "tags": [
     "VOICE",
@@ -4281,7 +4231,7 @@
    "file": "broadsheet_2026_06.pdf",
    "url": "static/media/broadsheet_2026_06.pdf",
    "ext": "pdf",
-   "size": 1666254,
+   "size": 1762526,
    "date": "2026-06-01",
    "tags": [
     "VOICE",
@@ -4315,7 +4265,7 @@
    "file": "broadsheet_2026_08.pdf",
    "url": "static/media/broadsheet_2026_08.pdf",
    "ext": "pdf",
-   "size": 3340011,
+   "size": 3441715,
    "date": "2026-08-01",
    "tags": [
     "VOICE",
@@ -4350,7 +4300,7 @@
    "file": "compilation_10_2026-05.pdf",
    "url": "static/media/compilation_10_2026-05.pdf",
    "ext": "pdf",
-   "size": 3104101,
+   "size": 3084675,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -4602,7 +4552,7 @@
    "file": "compilation_10_2026-06.pdf",
    "url": "static/media/compilation_10_2026-06.pdf",
    "ext": "pdf",
-   "size": 16547384,
+   "size": 16523089,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -4854,7 +4804,7 @@
    "file": "compilation_10_2026-07.pdf",
    "url": "static/media/compilation_10_2026-07.pdf",
    "ext": "pdf",
-   "size": 4651481,
+   "size": 4625250,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -5106,7 +5056,7 @@
    "file": "compilation_10_2026-08.pdf",
    "url": "static/media/compilation_10_2026-08.pdf",
    "ext": "pdf",
-   "size": 8473035,
+   "size": 8447293,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -5358,7 +5308,7 @@
    "file": "compilation_10_2026.pdf",
    "url": "static/media/compilation_10_2026.pdf",
    "ext": "pdf",
-   "size": 22080690,
+   "size": 22062665,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -5610,7 +5560,7 @@
    "file": "compilation_10_All-time.pdf",
    "url": "static/media/compilation_10_All-time.pdf",
    "ext": "pdf",
-   "size": 21427588,
+   "size": 21408960,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -5862,7 +5812,7 @@
    "file": "Equal_Work_Equal_Pay_The_Maruti-Suzuki_Uprising_20260902_182c3b.epub",
    "url": "static/publications/Equal_Work_Equal_Pay_The_Maruti-Suzuki_Uprising_20260902_182c3b.epub",
    "ext": "epub",
-   "size": 3447932,
+   "size": 3447048,
    "date": "2026-09-02",
    "tags": [],
    "subtitle": null,
@@ -5884,7 +5834,7 @@
    "file": "gazette_130.pdf",
    "url": "static/media/gazette_130.pdf",
    "ext": "pdf",
-   "size": 1114665,
+   "size": 1231942,
    "date": "2026-09-19",
    "tags": [
     "Dissent",
@@ -5931,7 +5881,7 @@
    "file": "broadsheet_2026_09.pdf",
    "url": "static/media/broadsheet_2026_09.pdf",
    "ext": "pdf",
-   "size": 683135,
+   "size": 779737,
    "date": "2026-09-01",
    "tags": [
     "VOICE",
@@ -5966,7 +5916,7 @@
    "file": "compilation_10_all.html",
    "url": "static/media/compilation_10_all.html",
    "ext": "html",
-   "size": 6660118,
+   "size": 5972689,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -6212,6 +6162,328 @@
      "2026-05-12",
      "2026-08-22"
     ]
+   }
+  },
+  {
+   "file": "gazette_134.html",
+   "url": "static/media/gazette_134.html",
+   "ext": "html",
+   "size": 9609946,
+   "date": "2026-11-29",
+   "tags": [
+    "Contract Labour",
+    "Delhi",
+    "Diwali",
+    "Female Foeticide",
+    "Labour",
+    "Migration"
+   ],
+   "subtitle": null,
+   "type": "gazette",
+   "title": "What is in a Frame?",
+   "cover": "static/uploads/_icon_620024f703ac.png",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "gazettes",
+   "id": "gazette-134",
+   "year": "2026",
+   "publication_id": 322,
+   "dtp_project_id": 239,
+   "byline": "Mouli Sharma",
+   "authors": [
+    {
+     "name": "Mouli Sharma",
+     "role": "author"
+    }
+   ],
+   "description": "Glass; wasted charcoal, plastic, and wood bits; a cardboard cutout; and four strips of tape—these are the bones of the photoframing trade. A work that is, for lack of a better phrase, literally marginal.",
+   "reading_time": 17,
+   "category": "Photo Essays",
+   "section_name": "Labour",
+   "author": "Mouli Sharma",
+   "article_count": 1
+  },
+  {
+   "file": "gazette_135.html",
+   "url": "static/media/gazette_135.html",
+   "ext": "html",
+   "size": 237907,
+   "date": "2026-12-23",
+   "tags": [
+    "Academic Freedom",
+    "Bihar",
+    "Dissent",
+    "Jamia Millia Islamia"
+   ],
+   "subtitle": null,
+   "type": "gazette",
+   "title": "“The University can’t issue a fatwa”: Lubaib Basheer’s Response to Jamia Millia Islamia",
+   "cover": "static/uploads/_icon_6d44b960fa22.png",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "gazettes",
+   "id": "gazette-135",
+   "year": "2026",
+   "publication_id": 323,
+   "dtp_project_id": 240,
+   "byline": "Lubaib Mohammed Basheer",
+   "authors": [
+    {
+     "name": "Lubaib Mohammed Basheer",
+     "role": "author"
+    }
+   ],
+   "description": "On 4 December 2026, research scholar at Jamia Millia Islamia, Lubaib Mohammed Basheer, received a show cause notice from the University’s chief proctor—for organising a funeral prayer in memory of two Muslim children murdered in Bihar. The University called upon him to ‘explain his actions’, though a week later they would suspend him and ban him from the campus for doing so, deeming the prayer ‘unwarranted’ and ‘inappropriate’. This was his response.",
+   "reading_time": 6,
+   "category": "Letters",
+   "section_name": "Education",
+   "author": "Lubaib Mohammed Basheer",
+   "article_count": 1
+  },
+  {
+   "file": "gazette_136.html",
+   "url": "static/media/gazette_136.html",
+   "ext": "html",
+   "size": 95674,
+   "date": "2026-12-23",
+   "tags": [
+    "Caste",
+    "Poetry",
+    "Theatre"
+   ],
+   "subtitle": null,
+   "type": "gazette",
+   "title": "नाटक",
+   "cover": "static/uploads/_icon_162fff7592f9.png",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "gazettes",
+   "id": "gazette-136",
+   "year": "2026",
+   "publication_id": 324,
+   "dtp_project_id": 241,
+   "byline": "Johana",
+   "authors": [
+    {
+     "name": "Johana",
+     "role": "author"
+    }
+   ],
+   "description": "जो बस्तियों में जाते हैं / पर जिनके घरों में बस्तियाँ नहीं जाती।",
+   "reading_time": 3,
+   "section_name": "Poetry",
+   "author": "Johana",
+   "article_count": 1
+  },
+  {
+   "file": "broadsheet_2026_12.pdf",
+   "url": "static/media/broadsheet_2026_12.pdf",
+   "ext": "pdf",
+   "size": 437076,
+   "date": "2026-12-01",
+   "tags": [
+    "VOICE",
+    "EXPRESS",
+    "DECEMBER"
+   ],
+   "subtitle": null,
+   "type": "broadsheet",
+   "title": "The Voice Express - December 2026",
+   "cover": "static/uploads/_icon_c24256ac4811.png",
+   "read_file": "broadsheet_scroll_2026_12.html",
+   "read_url": "static/media/broadsheet_scroll_2026_12.html",
+   "read_ext": "html",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "broadsheets",
+   "id": "broadsheet-2026-12",
+   "year": "2026",
+   "publication_id": 325,
+   "dtp_project_id": 242,
+   "author": null,
+   "series": {
+    "key": "tve-monthly",
+    "label": "The Voice Express",
+    "kind": "issues",
+    "role": "issue",
+    "issue": "2026-12"
+   }
+  },
+  {
+   "file": "gazette_132.html",
+   "url": "static/media/gazette_132.html",
+   "ext": "html",
+   "size": 3380441,
+   "date": "2026-10-02",
+   "tags": [
+    "Delhi",
+    "Dissent",
+    "Elections",
+    "Indian Politics",
+    "Protest",
+    "Reportage"
+   ],
+   "subtitle": null,
+   "type": "gazette",
+   "title": "“Completely illogical”: Delegation seeking police permission for Jantar Mantar protest against Gyanesh Kumar on 2nd October denied, slam sycophantic culture",
+   "cover": "static/uploads/_icon_c5224d802cf9.png",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "gazettes",
+   "id": "gazette-132",
+   "year": "2026",
+   "publication_id": 326,
+   "dtp_project_id": 243,
+   "byline": "Mouli Sharma - Photos by Mouli Sharma - Edited by Mouli Sharma",
+   "authors": [
+    {
+     "name": "Mouli Sharma",
+     "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "photographer"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
+    }
+   ],
+   "description": "The Delhi Police on 28 September 2026 denied permission for a protest against CEC Gyanesh Kumar for alleged abuse of authority and election irregularities, and manipulation of voter rolls through SIR on 2 October 2026 at Jantar Mantar. A delegation of prominent activists including Neha Bora, Yogendra Yadav, Nandita Narain and Prashant Bhushan visited the Parliament Street Police station for an hour long discussion regarding the same, but the efforts did not reap fruit, leading to questions about the culture of ‘police permitted’ protests being raised.",
+   "reading_time": 7,
+   "category": "Reports",
+   "section_name": "Politics",
+   "author": "Mouli Sharma - Photos by Mouli Sharma - Edited by Mouli Sharma",
+   "article_count": 1
+  },
+  {
+   "file": "gazette_133.html",
+   "url": "static/media/gazette_133.html",
+   "ext": "html",
+   "size": 966508,
+   "date": "2026-11-18",
+   "tags": [
+    "Media",
+    "Misogyny",
+    "Pop Culture",
+    "Sit-com",
+    "Tropes"
+   ],
+   "subtitle": null,
+   "type": "gazette",
+   "title": "In Defense of the ‘White SJW’",
+   "cover": "static/uploads/_icon_9bacfd844d1f.png",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "gazettes",
+   "id": "gazette-133",
+   "year": "2026",
+   "publication_id": 327,
+   "dtp_project_id": 244,
+   "byline": "Minhaj Faridh - Edited by Mouli Sharma - Art by Mouli Sharma - Typeset by Mouli Sharma - Post-edited by Mouli Sharma",
+   "authors": [
+    {
+     "name": "Minhaj Faridh",
+     "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "illustrator"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "typesetter"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "post-editor"
+    }
+   ],
+   "description": "Let us concede, for a moment, that all such characters are indeed, performative. All of them insincere and cynical actors for whom the only thing that matters is the supposed image of themselves they are trying to project. Let us hold all of this as manifestly true.\n\nDoes it matter?",
+   "reading_time": 6,
+   "category": "Opinion",
+   "section_name": "Media",
+   "author": "Minhaj Faridh - Edited by Mouli Sharma - Art by Mouli Sharma - Typeset by Mouli Sharma - Post-edited by Mouli Sharma",
+   "article_count": 1
+  },
+  {
+   "file": "broadsheet_2026_10.pdf",
+   "url": "static/media/broadsheet_2026_10.pdf",
+   "ext": "pdf",
+   "size": 1747140,
+   "date": "2026-10-01",
+   "tags": [
+    "VOICE",
+    "EXPRESS",
+    "OCTOBER"
+   ],
+   "subtitle": null,
+   "type": "broadsheet",
+   "title": "The Voice Express - October 2026",
+   "cover": "static/uploads/_icon_7d1391f860b1.png",
+   "read_file": "broadsheet_scroll_2026_10.html",
+   "read_url": "static/media/broadsheet_scroll_2026_10.html",
+   "read_ext": "html",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "broadsheets",
+   "id": "broadsheet-2026-10",
+   "year": "2026",
+   "publication_id": 328,
+   "dtp_project_id": 245,
+   "author": null,
+   "series": {
+    "key": "tve-monthly",
+    "label": "The Voice Express",
+    "kind": "issues",
+    "role": "issue",
+    "issue": "2026-10"
+   }
+  },
+  {
+   "file": "broadsheet_2026_11.pdf",
+   "url": "static/media/broadsheet_2026_11.pdf",
+   "ext": "pdf",
+   "size": 3912809,
+   "date": "2026-11-01",
+   "tags": [
+    "VOICE",
+    "EXPRESS",
+    "NOVEMBER"
+   ],
+   "subtitle": null,
+   "type": "broadsheet",
+   "title": "The Voice Express - November 2026",
+   "cover": "static/uploads/_icon_b0b5ee8d9d0b.png",
+   "read_file": "broadsheet_scroll_2026_11.html",
+   "read_url": "static/media/broadsheet_scroll_2026_11.html",
+   "read_ext": "html",
+   "currency": "INR",
+   "price_min": 0.0,
+   "price_sugg": 0.0,
+   "section": "broadsheets",
+   "id": "broadsheet-2026-11",
+   "year": "2026",
+   "publication_id": 329,
+   "dtp_project_id": 246,
+   "author": null,
+   "series": {
+    "key": "tve-monthly",
+    "label": "The Voice Express",
+    "kind": "issues",
+    "role": "issue",
+    "issue": "2026-11"
    }
   }
  ]
