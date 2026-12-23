@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-02T17:06:52Z",
+ "generated": "2026-11-29T02:21:05Z",
  "sections": [
   {
    "key": "gazettes",
@@ -2624,12 +2624,8 @@
    "url": "static/media/gazette_72.pdf",
    "ext": "pdf",
    "size": 1044418,
-   "date": "2023-04-04",
-   "tags": [
-    "Explainer",
-    "H3N2",
-    "Public Health"
-   ],
+   "date": "2026-08-24",
+   "tags": [],
    "subtitle": null,
    "type": "gazette",
    "title": "Gazette: Understanding H3N2: Symptoms, Transmission, and Prevention",
@@ -2642,21 +2638,10 @@
    "price_sugg": 0.0,
    "section": "gazettes",
    "id": "gazette-72",
-   "year": "2023",
+   "year": "2026",
    "publication_id": 261,
    "dtp_project_id": 103,
-   "byline": "Mouli Sharma",
-   "authors": [
-    {
-     "name": "Mouli Sharma",
-     "role": "author"
-    }
-   ],
-   "description": "An explainer on the H3N2 influenza virus, its origins in the 1968 Hong Kong pandemic, how it spreads, what symptoms to watch for, and what protection is available as the strain continues to concern health professionals worldwide.",
-   "reading_time": 5,
-   "category": "Reports",
-   "section_name": "Features",
-   "author": "Mouli Sharma",
+   "author": null,
    "article_count": 1
   },
   {
@@ -2785,12 +2770,8 @@
    "url": "static/media/gazette_85.pdf",
    "ext": "pdf",
    "size": 391947,
-   "date": "2023-09-10",
-   "tags": [
-    "Interview",
-    "Journalism",
-    "Media"
-   ],
+   "date": "2026-08-24",
+   "tags": [],
    "subtitle": null,
    "type": "gazette",
    "title": "Gazette: Merchandise",
@@ -2803,21 +2784,10 @@
    "price_sugg": 0.0,
    "section": "gazettes",
    "id": "gazette-85",
-   "year": "2023",
+   "year": "2026",
    "publication_id": 265,
    "dtp_project_id": 81,
-   "byline": "Mayur Lookhar",
-   "authors": [
-    {
-     "name": "Mayur Lookhar",
-     "role": "author"
-    }
-   ],
-   "description": "Film critic and former Times Group journalist Mayur Lookhar speaks with TVE correspondent Jia Ahuja about what objectivity actually means inside a media institution, the economics of entertainment journalism, the silence around labour, and what it costs to tell the truth on a platform owned by someone else.",
-   "reading_time": 12,
-   "category": "Interviews",
-   "section_name": "Media",
-   "author": "Mayur Lookhar",
+   "author": null,
    "article_count": 1
   },
   {
