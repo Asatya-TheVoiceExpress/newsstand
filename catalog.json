@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-25T10:42:52Z",
+ "generated": "2026-12-25T12:18:18Z",
  "sections": [
   {
    "key": "gazettes",
    "label": "Gazettes",
-   "count": 46
+   "count": 45
   },
   {
    "key": "booklets",
@@ -1055,7 +1055,7 @@
    "file": "broadsheet_2023_02.pdf",
    "url": "static/media/broadsheet_2023_02.pdf",
    "ext": "pdf",
-   "size": 1277774,
+   "size": 550664,
    "date": "2023-02-01",
    "tags": [
     "VOICE",
@@ -1090,7 +1090,7 @@
    "file": "broadsheet_2023_03.pdf",
    "url": "static/media/broadsheet_2023_03.pdf",
    "ext": "pdf",
-   "size": 1041496,
+   "size": 1044425,
    "date": "2023-03-01",
    "tags": [
     "VOICE",
@@ -1125,7 +1125,7 @@
    "file": "broadsheet_2023_04.pdf",
    "url": "static/media/broadsheet_2023_04.pdf",
    "ext": "pdf",
-   "size": 811380,
+   "size": 814610,
    "date": "2023-04-01",
    "tags": [
     "VOICE",
@@ -1160,7 +1160,7 @@
    "file": "broadsheet_2023_09.pdf",
    "url": "static/media/broadsheet_2023_09.pdf",
    "ext": "pdf",
-   "size": 1387308,
+   "size": 1389810,
    "date": "2023-09-01",
    "tags": [
     "VOICE",
@@ -1195,7 +1195,7 @@
    "file": "broadsheet_2024_02.pdf",
    "url": "static/media/broadsheet_2024_02.pdf",
    "ext": "pdf",
-   "size": 2174366,
+   "size": 2172364,
    "date": "2024-02-01",
    "tags": [
     "VOICE",
@@ -1230,7 +1230,7 @@
    "file": "broadsheet_2024_03.pdf",
    "url": "static/media/broadsheet_2024_03.pdf",
    "ext": "pdf",
-   "size": 959349,
+   "size": 961566,
    "date": "2024-03-01",
    "tags": [
     "VOICE",
@@ -1265,7 +1265,7 @@
    "file": "broadsheet_2024_04.pdf",
    "url": "static/media/broadsheet_2024_04.pdf",
    "ext": "pdf",
-   "size": 1337472,
+   "size": 1339613,
    "date": "2024-04-01",
    "tags": [
     "VOICE",
@@ -1300,7 +1300,7 @@
    "file": "broadsheet_2024_07.pdf",
    "url": "static/media/broadsheet_2024_07.pdf",
    "ext": "pdf",
-   "size": 1270041,
+   "size": 1265414,
    "date": "2024-07-01",
    "tags": [
     "VOICE",
@@ -1334,7 +1334,7 @@
    "file": "broadsheet_2024_08.pdf",
    "url": "static/media/broadsheet_2024_08.pdf",
    "ext": "pdf",
-   "size": 1308729,
+   "size": 1304921,
    "date": "2024-08-01",
    "tags": [
     "VOICE",
@@ -1369,7 +1369,7 @@
    "file": "broadsheet_2024_09.pdf",
    "url": "static/media/broadsheet_2024_09.pdf",
    "ext": "pdf",
-   "size": 1866617,
+   "size": 1860146,
    "date": "2024-09-01",
    "tags": [
     "VOICE",
@@ -1404,7 +1404,7 @@
    "file": "broadsheet_2024_10.pdf",
    "url": "static/media/broadsheet_2024_10.pdf",
    "ext": "pdf",
-   "size": 3796359,
+   "size": 3795448,
    "date": "2024-10-01",
    "tags": [
     "VOICE",
@@ -1439,7 +1439,7 @@
    "file": "broadsheet_2025_01.pdf",
    "url": "static/media/broadsheet_2025_01.pdf",
    "ext": "pdf",
-   "size": 2019614,
+   "size": 2018154,
    "date": "2025-01-01",
    "tags": [
     "VOICE",
@@ -1474,7 +1474,7 @@
    "file": "broadsheet_2025_07.pdf",
    "url": "static/media/broadsheet_2025_07.pdf",
    "ext": "pdf",
-   "size": 683287,
+   "size": 682257,
    "date": "2025-07-01",
    "tags": [
     "VOICE",
@@ -1508,7 +1508,7 @@
    "file": "broadsheet_2025_12.pdf",
    "url": "static/media/broadsheet_2025_12.pdf",
    "ext": "pdf",
-   "size": 626868,
+   "size": 624546,
    "date": "2025-12-01",
    "tags": [
     "VOICE",
@@ -1543,7 +1543,7 @@
    "file": "broadsheet_2026_01.pdf",
    "url": "static/media/broadsheet_2026_01.pdf",
    "ext": "pdf",
-   "size": 395424,
+   "size": 398841,
    "date": "2026-01-01",
    "tags": [
     "VOICE",
@@ -1578,7 +1578,7 @@
    "file": "broadsheet_2026_03.pdf",
    "url": "static/media/broadsheet_2026_03.pdf",
    "ext": "pdf",
-   "size": 3951430,
+   "size": 3950794,
    "date": "2026-03-01",
    "tags": [
     "VOICE",
@@ -1613,7 +1613,7 @@
    "file": "broadsheet_2026_04.pdf",
    "url": "static/media/broadsheet_2026_04.pdf",
    "ext": "pdf",
-   "size": 663213,
+   "size": 660401,
    "date": "2026-04-01",
    "tags": [
     "VOICE",
@@ -1648,7 +1648,7 @@
    "file": "broadsheet_2026_07.pdf",
    "url": "static/media/broadsheet_2026_07.pdf",
    "ext": "pdf",
-   "size": 1063158,
+   "size": 1060585,
    "date": "2026-07-01",
    "tags": [
     "VOICE",
@@ -2074,18 +2074,18 @@
    "year": "2025",
    "publication_id": 247,
    "dtp_project_id": 129,
-   "byline": "Mouli Sharma",
+   "byline": "Edited by Mouli Sharma",
    "authors": [
     {
      "name": "Mouli Sharma",
-     "role": "author"
+     "role": "editor"
     }
    ],
    "description": "The official press release of the Maruti Suzuki Asthayi Mazdoor Sangh, founded on 5th January 2025 in a mass meeting of over three thousand non-permanent workers at Gurgaon, announcing the union's formation, its charter of demands, and its solidarity with the already-protesting terminated workers.",
    "reading_time": 3,
    "category": "Press Releases",
    "section_name": "Labour",
-   "author": "Mouli Sharma",
+   "author": "Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -2156,18 +2156,18 @@
    "year": "2025",
    "publication_id": 249,
    "dtp_project_id": 131,
-   "byline": "Mouli Sharma",
+   "byline": "Edited by Mouli Sharma",
    "authors": [
     {
      "name": "Mouli Sharma",
-     "role": "author"
+     "role": "editor"
     }
    ],
    "description": "Thousands of current and former non-permanent Maruti-Suzuki workers gathered at the Gurgaon DC office on 10th January 2025 to submit their charter of demands, challenging the company's hire-and-fire labour practices and demanding equal pay and permanent employment alongside the already-protesting terminated workers.",
    "reading_time": 6,
    "category": "Press Releases",
    "section_name": "Labour",
-   "author": "Mouli Sharma",
+   "author": "Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -2238,18 +2238,18 @@
    "year": "2025",
    "publication_id": 251,
    "dtp_project_id": 133,
-   "byline": "Mouli Sharma",
+   "byline": "Edited by Mouli Sharma",
    "authors": [
     {
      "name": "Mouli Sharma",
-     "role": "author"
+     "role": "editor"
     }
    ],
    "description": "A press note from the civil society coalition, including students, academics, economist Jean Drèze, and former IAS officer Harsh Mander, that organised a silent Palestine solidarity demonstration at Delhi's Nehru Place on 29th July 2025, and encountered mob violence and police threats for doing so.",
    "reading_time": 3,
    "category": "Press Releases",
    "section_name": "International",
-   "author": "Mouli Sharma",
+   "author": "Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -2484,58 +2484,22 @@
    "year": "2023",
    "publication_id": 257,
    "dtp_project_id": 149,
-   "byline": "Mouli Sharma",
+   "byline": "Rashi Akanksha - Edited by Mouli Sharma",
    "authors": [
     {
-     "name": "Mouli Sharma",
+     "name": "Rashi Akanksha",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "A review of Agatha Christie's 1944 psychological novel written under the pseudonym Mary Westmacott, a departure from her detective fiction that follows Joan Scudamore, stranded in the Iraqi desert and forced, for the first time, to reckon with the lies she has built her life around.",
    "reading_time": 2,
    "category": "Reviews",
    "section_name": "Culture",
-   "author": "Mouli Sharma",
-   "article_count": 1
-  },
-  {
-   "file": "gazette_69.pdf",
-   "url": "static/media/gazette_69.pdf",
-   "ext": "pdf",
-   "size": 1582044,
-   "date": "2023-02-26",
-   "tags": [
-    "Book Review",
-    "Feminism",
-    "Taslima Nasrin"
-   ],
-   "subtitle": null,
-   "type": "gazette",
-   "title": "Aurat ke Haq Mein",
-   "cover": "static/uploads/_icon_238a93b83e41.png",
-   "read_file": "gazette_69.html",
-   "read_url": "static/media/gazette_69.html",
-   "read_ext": "html",
-   "currency": "INR",
-   "price_min": 0.0,
-   "price_sugg": 0.0,
-   "section": "gazettes",
-   "id": "gazette-69",
-   "year": "2023",
-   "publication_id": 258,
-   "dtp_project_id": 100,
-   "byline": "Mouli Sharma",
-   "authors": [
-    {
-     "name": "Mouli Sharma",
-     "role": "author"
-    }
-   ],
-   "description": "A review of Taslima Nasrin's 'Aurat ke Haq Mein', a searing feminist work that refuses to make peace with the patriarchal structures that silence women, and asks the questions that religious fundamentalists and compliant societies alike would rather go unanswered.",
-   "reading_time": 1,
-   "category": "Reviews",
-   "section_name": "Gender",
-   "author": "Mouli Sharma",
+   "author": "Rashi Akanksha - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -2564,18 +2528,22 @@
    "year": "2023",
    "publication_id": 259,
    "dtp_project_id": 101,
-   "byline": "Mouli Sharma",
+   "byline": "Shilpi Kumari - Edited by Mouli Sharma",
    "authors": [
     {
-     "name": "Mouli Sharma",
+     "name": "Shilpi Kumari",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "फागुन के रंगों में बचपन की यादें, होली की आमद के साथ जागती खुशियां, आम के पेड़ों की महक, कोयल की कूंक, और जोगीरा की धुन में छुपे वो पुराने दिन। शिल्पी कुमारी की तस्वीरों के साथ जीवन के रंगों को समेटता एक कविता-आलेख।",
-   "reading_time": 7,
+   "reading_time": 5,
    "category": "Opinion",
    "section_name": "Culture",
-   "author": "Mouli Sharma",
+   "author": "Shilpi Kumari - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -2605,18 +2573,22 @@
    "year": "2023",
    "publication_id": 260,
    "dtp_project_id": 102,
-   "byline": "Mouli Sharma",
+   "byline": "Ananya Bansal - Edited by Mouli Sharma",
    "authors": [
     {
-     "name": "Mouli Sharma",
+     "name": "Ananya Bansal",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "Eight years on from its release, a re-examination of what Imtiaz Ali's Tamasha actually says about theatre, storytelling, and the creative self, and why the 'trapped artist' metaphor it gave a generation of corporate workers has become so inescapable, and so misused.",
    "reading_time": 2,
    "category": "Reviews",
    "section_name": "Culture",
-   "author": "Mouli Sharma",
+   "author": "Ananya Bansal - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -2646,18 +2618,22 @@
    "year": "2023",
    "publication_id": 262,
    "dtp_project_id": 104,
-   "byline": "Mouli Sharma",
+   "byline": "Shilpi Kumari - Edited by Mouli Sharma",
    "authors": [
     {
-     "name": "Mouli Sharma",
+     "name": "Shilpi Kumari",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "नितिन नीरा चंद्रा और दिनेश मिश्रा की डॉक्यूमेंट्री 'बोया पेड़ बबूल का' की समीक्षा, जो बाढ़ की त्रासदी और इंसानी लालच के बीच की कड़वी सच्चाई को सामने रखती है। 2008 के कुशाहा तटबंध टूटने की याद और आज भी जारी पीड़ा की पृष्ठभूमि में एक ज़रूरी फिल्म।",
-   "reading_time": 4,
+   "reading_time": 3,
    "category": "Reviews",
    "section_name": "Culture",
-   "author": "Mouli Sharma",
+   "author": "Shilpi Kumari - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -3213,18 +3189,22 @@
    "year": "2024",
    "publication_id": 277,
    "dtp_project_id": 117,
-   "byline": "Mouli Sharma",
+   "byline": "Shilpi Kumari - Edited by Mouli Sharma",
    "authors": [
     {
-     "name": "Mouli Sharma",
+     "name": "Shilpi Kumari",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "तसलीमा नसरीन की 'औरत के हक में' की हिंदी समीक्षा, एक ऐसी किताब जो पितृसत्ता, धार्मिक कट्टरवाद और स्त्री-स्वतंत्रता के सवालों को बेबाकी से उठाती है। विज्ञान की तार्किकता पर खड़े तसलीमा के सवाल हर उस औरत के लिए ज़रूरी हैं जो अपने आस-पास बिछाए जाल को पहचानना चाहती है।",
-   "reading_time": 4,
+   "reading_time": 2,
    "category": "Reviews",
    "section_name": "Gender",
-   "author": "Mouli Sharma",
+   "author": "Shilpi Kumari - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
@@ -3369,7 +3349,7 @@
    "file": "compilation_10_2026-05-18-2026-05-24.pdf",
    "url": "static/media/compilation_10_2026-05-18-2026-05-24.pdf",
    "ext": "pdf",
-   "size": 1156029,
+   "size": 1156030,
    "date": "2026-05-24",
    "tags": [
     "BLOTTER",
@@ -3432,7 +3412,7 @@
    "file": "compilation_10_2026-05-27-2026-05-30.pdf",
    "url": "static/media/compilation_10_2026-05-27-2026-05-30.pdf",
    "ext": "pdf",
-   "size": 1025594,
+   "size": 1025595,
    "date": "2026-05-30",
    "tags": [
     "BLOTTER",
@@ -3489,7 +3469,7 @@
    "file": "compilation_10_2026-06-02-2026-06-05.pdf",
    "url": "static/media/compilation_10_2026-06-02-2026-06-05.pdf",
    "ext": "pdf",
-   "size": 3351551,
+   "size": 3351553,
    "date": "2026-06-05",
    "tags": [
     "BLOTTER",
@@ -3546,7 +3526,7 @@
    "file": "compilation_10_2026-06-08-2026-06-14.pdf",
    "url": "static/media/compilation_10_2026-06-08-2026-06-14.pdf",
    "ext": "pdf",
-   "size": 4742817,
+   "size": 4742815,
    "date": "2026-06-14",
    "tags": [
     "BLOTTER",
@@ -3609,7 +3589,7 @@
    "file": "compilation_10_2026-06-17-2026-06-20.pdf",
    "url": "static/media/compilation_10_2026-06-17-2026-06-20.pdf",
    "ext": "pdf",
-   "size": 3439782,
+   "size": 3439784,
    "date": "2026-06-20",
    "tags": [
     "BLOTTER",
@@ -3666,7 +3646,7 @@
    "file": "compilation_10_2026-06-23-2026-06-26.pdf",
    "url": "static/media/compilation_10_2026-06-23-2026-06-26.pdf",
    "ext": "pdf",
-   "size": 3453875,
+   "size": 3453877,
    "date": "2026-06-26",
    "tags": [
     "BLOTTER",
@@ -3723,7 +3703,7 @@
    "file": "compilation_10_2026-06-29-2026-07-05.pdf",
    "url": "static/media/compilation_10_2026-06-29-2026-07-05.pdf",
    "ext": "pdf",
-   "size": 2340799,
+   "size": 2340800,
    "date": "2026-07-05",
    "tags": [
     "BLOTTER",
@@ -3786,7 +3766,7 @@
    "file": "compilation_10_2026-07-08-2026-07-11.pdf",
    "url": "static/media/compilation_10_2026-07-08-2026-07-11.pdf",
    "ext": "pdf",
-   "size": 1038331,
+   "size": 1038330,
    "date": "2026-07-11",
    "tags": [
     "BLOTTER",
@@ -3843,7 +3823,7 @@
    "file": "compilation_10_2026-07-14-2026-07-17.pdf",
    "url": "static/media/compilation_10_2026-07-14-2026-07-17.pdf",
    "ext": "pdf",
-   "size": 1036861,
+   "size": 1036860,
    "date": "2026-07-17",
    "tags": [
     "BLOTTER",
@@ -3900,7 +3880,7 @@
    "file": "compilation_10_2026-07-20-2026-07-26.pdf",
    "url": "static/media/compilation_10_2026-07-20-2026-07-26.pdf",
    "ext": "pdf",
-   "size": 1155948,
+   "size": 1155950,
    "date": "2026-07-26",
    "tags": [
     "BLOTTER",
@@ -4020,7 +4000,7 @@
    "file": "compilation_10_2026-08-04-2026-08-07.pdf",
    "url": "static/media/compilation_10_2026-08-04-2026-08-07.pdf",
    "ext": "pdf",
-   "size": 2196279,
+   "size": 2196278,
    "date": "2026-08-07",
    "tags": [
     "BLOTTER",
@@ -4077,7 +4057,7 @@
    "file": "compilation_10_2026-08-10-2026-08-16.pdf",
    "url": "static/media/compilation_10_2026-08-10-2026-08-16.pdf",
    "ext": "pdf",
-   "size": 2908883,
+   "size": 2908884,
    "date": "2026-08-16",
    "tags": [
     "BLOTTER",
@@ -4140,7 +4120,7 @@
    "file": "compilation_10_2026-08-19-2026-08-22.pdf",
    "url": "static/media/compilation_10_2026-08-19-2026-08-22.pdf",
    "ext": "pdf",
-   "size": 2196669,
+   "size": 2196670,
    "date": "2026-08-22",
    "tags": [
     "BLOTTER",
@@ -4197,7 +4177,7 @@
    "file": "broadsheet_2026_05.pdf",
    "url": "static/media/broadsheet_2026_05.pdf",
    "ext": "pdf",
-   "size": 1038518,
+   "size": 1036638,
    "date": "2026-05-01",
    "tags": [
     "VOICE",
@@ -4231,7 +4211,7 @@
    "file": "broadsheet_2026_06.pdf",
    "url": "static/media/broadsheet_2026_06.pdf",
    "ext": "pdf",
-   "size": 1762526,
+   "size": 1762491,
    "date": "2026-06-01",
    "tags": [
     "VOICE",
@@ -4265,7 +4245,7 @@
    "file": "broadsheet_2026_08.pdf",
    "url": "static/media/broadsheet_2026_08.pdf",
    "ext": "pdf",
-   "size": 3441715,
+   "size": 3437504,
    "date": "2026-08-01",
    "tags": [
     "VOICE",
@@ -5881,7 +5861,7 @@
    "file": "broadsheet_2026_09.pdf",
    "url": "static/media/broadsheet_2026_09.pdf",
    "ext": "pdf",
-   "size": 779737,
+   "size": 782347,
    "date": "2026-09-01",
    "tags": [
     "VOICE",
@@ -6208,7 +6188,7 @@
    "file": "gazette_135.html",
    "url": "static/media/gazette_135.html",
    "ext": "html",
-   "size": 237907,
+   "size": 991997,
    "date": "2026-12-23",
    "tags": [
     "Academic Freedom",
@@ -6228,25 +6208,29 @@
    "year": "2026",
    "publication_id": 323,
    "dtp_project_id": 240,
-   "byline": "Lubaib Mohammed Basheer",
+   "byline": "Lubaib Mohammed Basheer - Edited by Mouli Sharma",
    "authors": [
     {
      "name": "Lubaib Mohammed Basheer",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "On 4 December 2026, research scholar at Jamia Millia Islamia, Lubaib Mohammed Basheer, received a show cause notice from the University’s chief proctor—for organising a funeral prayer in memory of two Muslim children murdered in Bihar. The University called upon him to ‘explain his actions’, though a week later they would suspend him and ban him from the campus for doing so, deeming the prayer ‘unwarranted’ and ‘inappropriate’. This was his response.",
    "reading_time": 6,
    "category": "Letters",
    "section_name": "Education",
-   "author": "Lubaib Mohammed Basheer",
+   "author": "Lubaib Mohammed Basheer - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
    "file": "gazette_136.html",
    "url": "static/media/gazette_136.html",
    "ext": "html",
-   "size": 95674,
+   "size": 848879,
    "date": "2026-12-23",
    "tags": [
     "Caste",
@@ -6265,24 +6249,28 @@
    "year": "2026",
    "publication_id": 324,
    "dtp_project_id": 241,
-   "byline": "Johana",
+   "byline": "Johana - Edited by Mouli Sharma",
    "authors": [
     {
      "name": "Johana",
      "role": "author"
+    },
+    {
+     "name": "Mouli Sharma",
+     "role": "editor"
     }
    ],
    "description": "जो बस्तियों में जाते हैं / पर जिनके घरों में बस्तियाँ नहीं जाती।",
    "reading_time": 3,
    "section_name": "Poetry",
-   "author": "Johana",
+   "author": "Johana - Edited by Mouli Sharma",
    "article_count": 1
   },
   {
    "file": "broadsheet_2026_12.pdf",
    "url": "static/media/broadsheet_2026_12.pdf",
    "ext": "pdf",
-   "size": 437076,
+   "size": 439694,
    "date": "2026-12-01",
    "tags": [
     "VOICE",
@@ -6420,7 +6408,7 @@
    "file": "broadsheet_2026_10.pdf",
    "url": "static/media/broadsheet_2026_10.pdf",
    "ext": "pdf",
-   "size": 1747140,
+   "size": 1749635,
    "date": "2026-10-01",
    "tags": [
     "VOICE",
@@ -6455,7 +6443,7 @@
    "file": "broadsheet_2026_11.pdf",
    "url": "static/media/broadsheet_2026_11.pdf",
    "ext": "pdf",
-   "size": 3912809,
+   "size": 3912806,
    "date": "2026-11-01",
    "tags": [
     "VOICE",

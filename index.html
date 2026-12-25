@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Voice Express Stand</title>
 <meta name="description" content="The Voice Express reading room - every gazette, broadsheet, booklet and magazine, free to read and yours to keep.">
+<link rel="canonical" href="https://newsstand.thevoiceexpress.in/">
+<meta property="og:site_name" content="The Voice Express">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Voice Express Stand">
+<meta property="og:description" content="The Voice Express reading room - every gazette, broadsheet, booklet and magazine, free to read and yours to keep.">
+<meta property="og:url" content="https://newsstand.thevoiceexpress.in/">
+<meta property="og:image" content="https://newsstand.thevoiceexpress.in/pub/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="logo.png">
@@ -135,14 +145,7 @@
   <div class="modal-card sm" role="dialog" aria-modal="true">
     <button class="modal-x" id="acct-x" aria-label="Close">&times;</button>
     <div class="acct-body">
-      <div class="acct-tabs">
-        <button id="tab-in" class="atab on">Sign in</button>
-        <button id="tab-up" class="atab">Create account</button>
-      </div>
-      <p class="acct-note" id="acct-note">No password &mdash; just a handle.</p>
-      <input id="acct-user" class="acct-user" placeholder="your handle" autocomplete="off" maxlength="40">
-      <button id="acct-go" class="btn-dl">Continue</button>
-      <p class="acct-msg" id="acct-msg"></p>
+      <div id="acct-form"></div>
     </div>
   </div>
 </div>
@@ -150,6 +153,7 @@
 <div id="toast" class="toast"></div>
 
 <script src="qr.js"></script>
+<script src="ve_auth.js"></script>
 <script src="app.js"></script>
 <script>
 (function(){

@@ -1,7 +1,7 @@
-var CACHE = "ve-shell-20261225161255";
+var CACHE = "ve-shell-20261225174821";
 var DOWNLOADS_CACHE = "ve-downloads-v1";
 var SCOPE = self.registration.scope; 
-var SHELL = ["", "index.html", "app.css", "app.js", "qr.js", "manifest.webmanifest", "logo.png", "config.json"]
+var SHELL = ["", "index.html", "app.css", "app.js", "qr.js", "ve_auth.js", "manifest.webmanifest", "logo.png", "config.json"]
   .map(function (p) { return new URL(p, SCOPE).href; });
 var SHELL_SET = {};
 SHELL.forEach(function (u) { SHELL_SET[u] = true; });
@@ -33,7 +33,8 @@ self.addEventListener("fetch", function (e) {
   var req = e.request;
   if (req.method !== "GET") return;
   var url = new URL(req.url);
-  if (url.origin !== location.origin) return;
+  // files: worker /f/ only
+  if (url.origin !== location.origin && url.pathname.indexOf("/f/") !== 0) return;
 
   e.respondWith(
     caches.open(DOWNLOADS_CACHE).then(function (dc) {

@@ -22,6 +22,7 @@
   ]).then(function (res) {
     CFG = res[0] || {}; var data = res[1] || {};
     PAY = CFG.pay || {}; API = CFG.api || "";
+    if (window.VEAuth) VEAuth.init(API);
     BRAND = CFG.brand || "The Voice Express";
     CUR = SYM[CFG.currency] || "";
     CAT = (data.catalog || []).map(normalize);
@@ -612,9 +613,10 @@
       b.onclick = function () { downloadItem(x); }; fb.appendChild(b); st.appendChild(fb);
     } else {
       var f = document.createElement("iframe");
-      f.src = rdUrl; f.title = x.title;
+      f.title = x.title;
       f.onload = function () { hookProgress(f); applyReaderSize(); hookSelection(f); };
       st.appendChild(f); rdFrame = f;
+      offlineSrc(rdUrl, function (src) { if (rdFrame === f) f.src = src; });
     }
     setReaderTheme(localStorage.getItem("ve_reader_theme") || "paper");
     setReaderSize(readerSize());
@@ -622,6 +624,13 @@
     logEvent("read", x, 0);
     $("#reader").hidden = false;
     trapOpen($("#reader"), $("#rd-back"));
+  }
+  // files: kept-offline copy (other-origin iframe skips sw)
+  function offlineSrc(u, done) {
+    if (!/^https?:/.test(u) || u.indexOf(location.origin) === 0 || !window.caches) return done(u);
+    caches.open("ve-downloads-v1").then(function (c) { return c.match(u); })
+      .then(function (r) { return r ? r.blob() : null; })
+      .then(function (b) { done(b ? URL.createObjectURL(b) : u); }, function () { done(u); });
   }
   function hookProgress(f) {
     try {
@@ -823,7 +832,13 @@
       sv.classList.toggle("on", on); sv.innerHTML = on ? "★" : "☆";
       sv.setAttribute("aria-pressed", on ? "true" : "false");
     };
-    acts.appendChild(read); acts.appendChild(dl); acts.appendChild(sv);
+    var sh = el("button", "btn-ghost", "Share");
+    sh.onclick = function () {
+      var u = location.origin + "/pub/" + x.id + "/";
+      if (navigator.share && matchMedia("(pointer:coarse)").matches) { navigator.share({ title: x.title, url: u }).catch(function () {}); return; }
+      navigator.clipboard.writeText(u).then(function () { toast("Link copied"); }, function () { toast(u); });
+    };
+    acts.appendChild(read); acts.appendChild(dl); acts.appendChild(sh); acts.appendChild(sv);
 
     var liked = LIKED.has(x.id);
     var lk = el("button", "btn-like" + (liked ? " on" : ""));
@@ -1050,7 +1065,10 @@
     } catch (e) {}
   }
   function downloadItem(x) {
-    var a = document.createElement("a"); a.href = x.url; a.download = x.file; a.target = "_blank"; a.rel = "noopener";
+    var href = x.url;
+    // files: other origin ignores a.download
+    if (/^https?:/.test(href) && href.indexOf(location.origin) !== 0) href += (href.indexOf("?") < 0 ? "?" : "&") + "dl=1";
+    var a = document.createElement("a"); a.href = href; a.download = x.file; a.target = "_blank"; a.rel = "noopener";
     document.body.appendChild(a); a.click(); a.remove();
     DLS.push({ id: x.id, file: x.file, title: x.title, t: new Date().toISOString() });
     localStorage.setItem(uk("ve_dls_"), JSON.stringify(DLS));
@@ -1183,47 +1201,29 @@
       }).catch(function () { st.className = "acct-msg err"; st.textContent = "Network error. Try again."; });
   };
 
-  var acctMode = "in";
+  // auth: email + password form (ve_auth.js)
   function openAcct(mode) {
-    acctMode = mode || "in";
-    $("#tab-in").classList.toggle("on", acctMode === "in");
-    $("#tab-up").classList.toggle("on", acctMode === "up");
-    $("#acct-note").textContent = acctMode === "up"
-      ? "No password — pick a unique handle. Your shelf travels with it."
-      : "Welcome back. Enter your handle to load your shelf.";
-    $("#acct-msg").textContent = ""; $("#acct-msg").className = "acct-msg";
-    $("#acct-user").value = ""; $("#acctmodal").hidden = false;
-    trapOpen($("#acctmodal"), $("#acct-user"));
+    $("#acctmodal").hidden = false;
+    VEAuth.form($("#acct-form"), {
+      mode: mode || "in",
+      cls: { input: "acct-user", btn: "btn-dl", msg: "acct-msg", err: "err", note: "acct-note", link: "acct-link" },
+      onDone: function (m) { signIn(m.username, m.library || []); setTimeout(closeAcct, 500); }
+    });
+    trapOpen($("#acctmodal"), $("#acct-form input"));
   }
   function closeAcct() { $("#acctmodal").hidden = true; trapClose($("#acctmodal")); }
   $("#acct-x").onclick = closeAcct;
   $("#acctmodal").addEventListener("click", function (e) { if (e.target.id === "acctmodal") closeAcct(); });
-  $("#tab-in").onclick = function () { openAcct("in"); };
-  $("#tab-up").onclick = function () { openAcct("up"); };
-  $("#acct-user").addEventListener("keydown", function (e) { if (e.key === "Enter") $("#acct-go").click(); });
-  $("#acct-go").onclick = function () {
-    var u = ($("#acct-user").value || "").trim(), msg = $("#acct-msg");
-    if (!/^[A-Za-z0-9_.-]{2,40}$/.test(u)) { msg.className = "acct-msg err"; msg.textContent = "2–40 chars: letters, numbers, _ . -"; return; }
-    if (!API) { msg.className = "acct-msg err"; msg.textContent = "Accounts need the backend configured."; return; }
-    msg.className = "acct-msg"; msg.textContent = "…";
-    jsonp({ action: acctMode === "up" ? "signup" : "login", username: u }).then(function (d) {
-      if (!d || !d.ok) {
-        msg.className = "acct-msg err";
-        msg.textContent = d && d.error === "taken" ? "That handle is taken." :
-          d && d.error === "nouser" ? "No such handle — create it?" : "Could not sign in.";
-        return;
-      }
-      signIn(d.username || u, d.library || []);
-      msg.className = "acct-msg ok"; msg.textContent = "Signed in."; setTimeout(closeAcct, 500);
-    }).catch(function () { msg.className = "acct-msg err"; msg.textContent = "Network error. Try again."; });
-  };
   function signIn(u, serverLib) {
     var anon = Array.from(LIB);
     USER = u; localStorage.setItem("ve_user", u);
     LIB = new Set(serverLib.concat(anon)); DLS = loadArr(uk("ve_dls_")); READS = loadMap(uk("ve_reads_")); POS = loadMap(uk("ve_pos_"));
     persistLib(); renderAcct(); toast("Welcome, @" + u); route();
   }
-  function signOut() { USER = ""; localStorage.removeItem("ve_user"); reloadLocal(); renderAcct(); toast("Signed out"); route(); }
+  function signOut() {
+    if (window.VEAuth) VEAuth.signOut().catch(function () {});
+    USER = ""; localStorage.removeItem("ve_user"); reloadLocal(); renderAcct(); toast("Signed out"); route();
+  }
   function reloadLocal() { LIB = loadSet(uk("ve_lib_")); DLS = loadArr(uk("ve_dls_")); READS = loadMap(uk("ve_reads_")); POS = loadMap(uk("ve_pos_")); loadNotes(); }
 
   function renderAcct() {
@@ -1352,8 +1352,11 @@
     $("#foot-meta").textContent = CAT.length + " publications  ·  updated " +
       (generated || "").slice(0, 10) + "  ·  " + BRAND + " — " + (CFG.tagline || "Truth Takes Time");
     buildNav(); renderAcct(); wireSearch();
-    if (USER && API) jsonp({ action: "getlib", username: USER }).then(function (d) {
-      if (d && d.ok) { LIB = new Set(d.library.concat(Array.from(LIB))); persistLib(); renderAcct(); if (location.hash.indexOf("#/library") === 0) route(); }
+    // auth: session decides who is signed in
+    if (API && window.VEAuth) VEAuth.me().then(function (m) {
+      if (!m) { if (USER) { USER = ""; localStorage.removeItem("ve_user"); reloadLocal(); renderAcct(); route(); } return; }
+      if (m.username !== USER) { signIn(m.username, m.library || []); return; }
+      LIB = new Set((m.library || []).concat(Array.from(LIB))); persistLib(); renderAcct(); if (location.hash.indexOf("#/library") === 0) route();
     }).catch(function () {});
     if (API) jsonp({ action: "likes_all" }).then(function (d) {
       if (!d || !d.counts) return;
