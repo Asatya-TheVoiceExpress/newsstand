@@ -1,4 +1,4 @@
-var CACHE = "ve-shell-20261225180631";
+var CACHE = "ve-shell-20261225191746";
 var DOWNLOADS_CACHE = "ve-downloads-v1";
 var SCOPE = self.registration.scope; 
 var SHELL = ["", "index.html", "app.css", "app.js", "qr.js", "ve_auth.js", "manifest.webmanifest", "logo.png", "config.json"]
